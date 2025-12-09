@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Gallery: Seven Natural Wonders</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="setTabIndexes()">
+
+    <h1>Seven Natural Wonders of the World</h1>
+    <p>Hover or Tab through the images below to preview and read descriptions.</p>
+
+    <div id="image">
+        <p>Hover over or focus on an image below to display here.</p>
+    </div>
+
+    <div class="gallery">
+        <img class="preview" 
+             src="https://minio.halongbay.com.vn/halongbay/images/17593669111730084792tructhangvinhhalong.jpg" 
+             alt="Ha Long Bay, Vietnam – Emerald waters surrounded by thousands of towering limestone islands covered in rainforest" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/grand-canyon-plaza-hotel/grandcanyonplaza/site-images/home-page-images/things-to-do-slider/grand-canyon-national-park-in-grand-canyon-plaza-tusayan-arizona.jpg?width=500&height=520" 
+             alt="Grand Canyon, USA – Vast red rock canyon carved by the Colorado River over millions of years" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://www.yha.com.au/contentassets/43c2f6125e5d40b3a531470b75f253a0/imagecebfx.png" 
+             alt="Great Barrier Reef, Australia – The world's largest coral reef system seen from space, teeming with marine life" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYGdNuAoJ0MXmyysaRNY1dyCHmbIt8WXQ2ng&s" 
+             alt="Mount Everest, Nepal/Tibet – The highest mountain on Earth at 8,848 meters, crowned with eternal snow" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://onetreeplanted.org/cdn/shop/articles/amazon-rainforest-facts_751x.jpg?v=1631742424" 
+             alt="Amazon Rainforest, South America – Dense green canopy of the largest tropical rainforest on Earth" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoR1ncscDtBshJ-ne82lqy5ZlCX3ebEffMzw&s" 
+             alt="Victoria Falls, Zambia/Zimbabwe – The largest sheet of falling water on Earth, known as The Smoke That Thunders" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+    </div>
+
+    <footer>
+        <p>Accessible Interactive Photo Gallery – Final Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
